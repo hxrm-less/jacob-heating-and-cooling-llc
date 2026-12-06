@@ -1,0 +1,47 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "photos/9/1.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Rooftop packaged heating and cooling unit on a flat roof under a blue work umbrella",
+    "by_owner": true,
+    "author": "Jacob Heating and Cooling LLC"
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "photos/9/0.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Outdoor air conditioning condenser on a pad against blue siding",
+    "by_owner": true,
+    "author": "Jacob Heating and Cooling LLC"
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "photos/9/3.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Outdoor air conditioning condenser on a new pad beside a blue house",
+    "by_owner": true,
+    "author": "Jacob Heating and Cooling LLC"
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "photos/9/5.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Water heater next to a furnace in a basement utility room",
+    "by_owner": true,
+    "author": "Jacob Heating and Cooling LLC"
+  },
+  {
+    "img": "work-4.webp",
+    "source_file": "photos/9/6.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Outdoor condenser with service gauges attached and a refrigerant tank on the walkway",
+    "by_owner": true,
+    "author": "Jacob Heating and Cooling LLC"
+  }
+]
